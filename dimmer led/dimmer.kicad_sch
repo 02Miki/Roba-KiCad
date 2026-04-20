@@ -5,6 +5,146 @@
 	(uuid "d5a61ab2-807f-4680-8873-8278cdf034f6")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED_Series"
 			(pin_names
 				(offset 1.016)
@@ -2694,7 +2834,7 @@
 	)
 	(text "resistenza 2.2k ohm per avere un carico fittizio di notte\nper evitare che buck faccia resettare esp"
 		(exclude_from_sim no)
-		(at 242.062 67.818 0)
+		(at 250.952 32.258 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2761,6 +2901,16 @@
 			)
 		)
 		(uuid "5eee0504-1c06-4db0-b03d-9cc1c38302e6")
+	)
+	(text "Condensatore elettrolitico per\ncercare di rendere alimentazione stabile\n"
+		(exclude_from_sim no)
+		(at 236.982 70.358 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7d3a0143-473e-41de-a9fb-4275d6c19773")
 	)
 	(text "+12V"
 		(exclude_from_sim no)
@@ -2871,18 +3021,6 @@
 		(uuid "6d28c650-7df6-4e4a-b71f-eb3b5545485b")
 	)
 	(junction
-		(at 203.2 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "716aa038-0a5d-4af2-b5b8-b5a46e0cd087")
-	)
-	(junction
-		(at 203.2 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77de3b53-d5a9-4a20-b9c7-7793727ea2e0")
-	)
-	(junction
 		(at 78.74 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2899,6 +3037,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2c627a8-c858-456f-a3ba-8b945583b144")
+	)
+	(junction
+		(at 205.74 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b731deab-c762-4552-bf7b-8d37fa9cbf83")
+	)
+	(junction
+		(at 205.74 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdd55a0d-bc14-4254-a2ef-cc956d6f5518")
 	)
 	(wire
 		(pts
@@ -2922,16 +3072,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 62.23) (xy 203.2 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "195d524f-eda5-4cb0-bf98-503b336233c1")
-	)
-	(wire
-		(pts
 			(xy 175.26 68.58) (xy 175.26 59.69)
 		)
 		(stroke
@@ -2942,7 +3082,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 78.74) (xy 203.2 78.74)
+			(xy 195.58 78.74) (xy 205.74 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3049,6 +3189,16 @@
 			(type default)
 		)
 		(uuid "37375a63-fe90-41a4-8dd0-acca8e637dc6")
+	)
+	(wire
+		(pts
+			(xy 205.74 62.23) (xy 224.79 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38c820ee-f354-4bcb-bd89-fb46b081f417")
 	)
 	(wire
 		(pts
@@ -3282,16 +3432,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 73.66) (xy 203.2 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6f77687-732b-4926-90f8-4f63fd0355e5")
-	)
-	(wire
-		(pts
 			(xy 78.74 41.91) (xy 78.74 50.8)
 		)
 		(stroke
@@ -3362,6 +3502,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 78.74) (xy 210.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2e21d83-0ba6-4cc6-9fce-363a30ca5d0b")
+	)
+	(wire
+		(pts
 			(xy 67.31 55.88) (xy 67.31 77.47)
 		)
 		(stroke
@@ -3379,16 +3529,6 @@
 			(type default)
 		)
 		(uuid "d5a7ab75-792e-4a90-9514-e63e1372ac06")
-	)
-	(wire
-		(pts
-			(xy 195.58 62.23) (xy 203.2 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7db7479-e2a8-418c-a67b-1d0bb58a94c7")
 	)
 	(wire
 		(pts
@@ -3422,17 +3562,27 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 78.74) (xy 210.82 78.74)
+			(xy 205.74 62.23) (xy 205.74 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e60eaa28-3488-486e-a6bc-fdf3c85acd48")
+		(uuid "dd523a05-17e5-413d-a91b-68a5fe02268e")
 	)
 	(wire
 		(pts
-			(xy 203.2 62.23) (xy 224.79 62.23)
+			(xy 205.74 72.39) (xy 205.74 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfead53e-4ef8-4a20-a0d4-139b5d2805c1")
+	)
+	(wire
+		(pts
+			(xy 195.58 62.23) (xy 205.74 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4186,6 +4336,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 205.74 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42dafdc0-5b10-4374-a45c-d24c1074db85")
+		(property "Reference" "C1"
+			(at 208.28 68.5862 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220 mF"
+			(at 208.28 71.1262 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 205.74 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 205.74 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bd1bf0fe-a950-463d-bf8c-a33dabd64cff")
+		)
+		(pin "2"
+			(uuid "bb0f823d-7962-4974-b556-d5a1fac0c514")
+		)
+		(instances
+			(project ""
+				(path "/d5a61ab2-807f-4680-8873-8278cdf034f6"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Mia Libreria:Buck Converter")
 		(at 185.42 71.12 0)
 		(unit 1)
@@ -4692,7 +4912,7 @@
 	)
 	(symbol
 		(lib_id "encoder_rotativo:R_US")
-		(at 203.2 69.85 0)
+		(at 212.09 34.29 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4701,7 +4921,7 @@
 		(fields_autoplaced yes)
 		(uuid "9833e0bd-ea13-4282-b530-e99cff252187")
 		(property "Reference" "R4"
-			(at 205.74 68.5799 0)
+			(at 214.63 33.0199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4710,7 +4930,7 @@
 			)
 		)
 		(property "Value" "2.2k Ohm"
-			(at 205.74 71.1199 0)
+			(at 214.63 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4719,7 +4939,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.216 70.104 90)
+			(at 213.106 34.544 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4728,7 +4948,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 203.2 69.85 0)
+			(at 212.09 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4737,7 +4957,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 203.2 69.85 0)
+			(at 212.09 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
