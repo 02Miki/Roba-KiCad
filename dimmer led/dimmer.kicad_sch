@@ -2692,6 +2692,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "resistenza 2.2k ohm per avere un carico fittizio di notte\nper evitare che buck faccia resettare esp"
+		(exclude_from_sim no)
+		(at 242.062 67.818 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "018a478e-738a-49b8-880e-eff78d56cc89")
+	)
 	(text "Anche se l'encoder può \nlavorare a 5V, si è deciso \ndi lavorare a 3.3V perché è \nla tensione alla quale \nlavora l'ESP"
 		(exclude_from_sim no)
 		(at 60.706 128.016 0)
@@ -2732,7 +2742,7 @@
 		)
 		(uuid "1ca9176b-2da3-40c9-95f4-bc70a24014b6")
 	)
-	(text "La resistenza da 1000 serve \nper evitare che il transistor\nsi frigga. Si usa da 1000 perché\nun valore più alto dissiperebbe \nmeno energia ma renderebbe i led meno\nreattivi allo spegnimento/accensione,\nmentre un valore più basso brucerebbe \npiù energia (vedere LTspice)"
+	(text "La resistenza da 1000 (470) serve \nper evitare che il transistor\nsi frigga. Si usa da 1000 perché\nun valore più alto dissiperebbe \nmeno energia ma renderebbe i led meno\nreattivi allo spegnimento/accensione,\nmentre un valore più basso brucerebbe \npiù energia (vedere LTspice)"
 		(exclude_from_sim no)
 		(at 33.274 48.514 0)
 		(effects
@@ -2861,6 +2871,18 @@
 		(uuid "6d28c650-7df6-4e4a-b71f-eb3b5545485b")
 	)
 	(junction
+		(at 203.2 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "716aa038-0a5d-4af2-b5b8-b5a46e0cd087")
+	)
+	(junction
+		(at 203.2 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77de3b53-d5a9-4a20-b9c7-7793727ea2e0")
+	)
+	(junction
 		(at 78.74 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2900,6 +2922,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 62.23) (xy 203.2 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "195d524f-eda5-4cb0-bf98-503b336233c1")
+	)
+	(wire
+		(pts
 			(xy 175.26 68.58) (xy 175.26 59.69)
 		)
 		(stroke
@@ -2907,6 +2939,16 @@
 			(type default)
 		)
 		(uuid "1ab58f9b-0b07-44f1-ab9b-5e8b1f10101d")
+	)
+	(wire
+		(pts
+			(xy 195.58 78.74) (xy 203.2 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b093cdc-b667-42cd-b050-81394e6b8a73")
 	)
 	(wire
 		(pts
@@ -2997,16 +3039,6 @@
 			(type default)
 		)
 		(uuid "34f00194-1417-437f-aec4-fdfea932ae38")
-	)
-	(wire
-		(pts
-			(xy 207.01 76.2) (xy 207.01 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "351400af-ffc8-4fe5-96a6-a2ae9613018b")
 	)
 	(wire
 		(pts
@@ -3170,6 +3202,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 71.12) (xy 195.58 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69313faa-5cc1-4068-a38b-b09693750148")
+	)
+	(wire
+		(pts
 			(xy 160.02 40.64) (xy 166.37 40.64)
 		)
 		(stroke
@@ -3177,16 +3219,6 @@
 			(type default)
 		)
 		(uuid "765b62bf-ce99-465a-b5c9-d140436d55f1")
-	)
-	(wire
-		(pts
-			(xy 166.37 71.12) (xy 166.37 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79209b63-df1f-45dc-8a80-aaf028a03451")
 	)
 	(wire
 		(pts
@@ -3200,6 +3232,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 40.64) (xy 149.86 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c6cdbe1-3bb5-4538-a7ef-84d1200b869d")
+	)
+	(wire
+		(pts
 			(xy 90.17 40.64) (xy 105.41 40.64)
 		)
 		(stroke
@@ -3207,16 +3249,6 @@
 			(type default)
 		)
 		(uuid "7fc4c99b-4d86-4576-8793-42c900383d35")
-	)
-	(wire
-		(pts
-			(xy 149.86 59.69) (xy 149.86 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84ec265b-0b89-4b0f-ad73-b637a94b7ad0")
 	)
 	(wire
 		(pts
@@ -3250,6 +3282,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 73.66) (xy 203.2 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6f77687-732b-4926-90f8-4f63fd0355e5")
+	)
+	(wire
+		(pts
 			(xy 78.74 41.91) (xy 78.74 50.8)
 		)
 		(stroke
@@ -3267,6 +3309,16 @@
 			(type default)
 		)
 		(uuid "b3ff7ada-2399-4b80-8a23-650f7d3f5db1")
+	)
+	(wire
+		(pts
+			(xy 166.37 40.64) (xy 166.37 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7738611-d1f0-4461-9858-5658b782617a")
 	)
 	(wire
 		(pts
@@ -3300,6 +3352,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 68.58) (xy 195.58 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc23e8a2-4e6d-485b-8660-646824542297")
+	)
+	(wire
+		(pts
 			(xy 67.31 55.88) (xy 67.31 77.47)
 		)
 		(stroke
@@ -3320,7 +3382,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 68.58) (xy 210.82 68.58)
+			(xy 195.58 62.23) (xy 203.2 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3337,16 +3399,6 @@
 			(type default)
 		)
 		(uuid "d9355488-69f2-4313-b6d1-1c387f99bb17")
-	)
-	(wire
-		(pts
-			(xy 195.58 71.12) (xy 207.01 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9ec8518-565f-4d04-b227-f3254ab24c79")
 	)
 	(wire
 		(pts
@@ -3370,6 +3422,26 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 78.74) (xy 210.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e60eaa28-3488-486e-a6bc-fdf3c85acd48")
+	)
+	(wire
+		(pts
+			(xy 203.2 62.23) (xy 224.79 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e74aa738-cdcb-4008-9072-7a469a57e99c")
+	)
+	(wire
+		(pts
 			(xy 41.91 92.71) (xy 41.91 113.03)
 		)
 		(stroke
@@ -3387,6 +3459,16 @@
 			(type default)
 		)
 		(uuid "f5d7e906-55ef-42bf-90d3-21d7041b6728")
+	)
+	(wire
+		(pts
+			(xy 210.82 78.74) (xy 210.82 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7805307-ef9a-4092-8bd4-e8c502826780")
 	)
 	(wire
 		(pts
@@ -3767,7 +3849,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 207.01 76.2 0)
+		(at 210.82 85.09 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3776,7 +3858,7 @@
 		(fields_autoplaced yes)
 		(uuid "10698e81-9a31-4bea-8251-dbcca3939d83")
 		(property "Reference" "#PWR01"
-			(at 207.01 82.55 0)
+			(at 210.82 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3785,7 +3867,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 207.01 81.28 0)
+			(at 210.82 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3793,7 +3875,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 207.01 76.2 0)
+			(at 210.82 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3802,7 +3884,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 76.2 0)
+			(at 210.82 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3811,7 +3893,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 207.01 76.2 0)
+			(at 210.82 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3899,7 +3981,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 210.82 68.58 0)
+		(at 224.79 62.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3908,7 +3990,7 @@
 		(fields_autoplaced yes)
 		(uuid "27f95c49-89bf-4886-9db4-2247019d2acf")
 		(property "Reference" "#PWR07"
-			(at 210.82 72.39 0)
+			(at 224.79 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3917,7 +3999,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 210.82 63.5 0)
+			(at 224.79 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3925,7 +4007,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 68.58 0)
+			(at 224.79 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3934,7 +4016,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 68.58 0)
+			(at 224.79 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3943,7 +4025,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 210.82 68.58 0)
+			(at 224.79 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4489,7 +4571,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k Ohm"
+		(property "Value" "470 Ohm"
 			(at 81.28 35.5599 0)
 			(effects
 				(font
@@ -4603,6 +4685,76 @@
 			(project ""
 				(path "/d5a61ab2-807f-4680-8873-8278cdf034f6"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "encoder_rotativo:R_US")
+		(at 203.2 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9833e0bd-ea13-4282-b530-e99cff252187")
+		(property "Reference" "R4"
+			(at 205.74 68.5799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2k Ohm"
+			(at 205.74 71.1199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.216 70.104 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 203.2 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 203.2 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b698dbfc-7d2d-4282-aca9-e120097e3aa7")
+		)
+		(pin "2"
+			(uuid "43c8c7e0-569f-4423-b8b6-1a5574bb9456")
+		)
+		(instances
+			(project "dimmer"
+				(path "/d5a61ab2-807f-4680-8873-8278cdf034f6"
+					(reference "R4")
 					(unit 1)
 				)
 			)
