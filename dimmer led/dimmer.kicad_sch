@@ -1621,6 +1621,232 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Sensor:BME280"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -8.89 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BME280"
+				(at 7.62 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering"
+				(at 38.1 -11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "3-in-1 sensor, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Bosch pressure humidity temperature environment environmental measurement digital"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*LGA*2.5x2.5mm*P0.65mm*Clockwise*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BME280_0_1"
+				(rectangle
+					(start -10.16 10.16)
+					(end 10.16 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "BME280_1_1"
+				(pin power_in line
+					(at -2.54 15.24 270)
+					(length 5.08)
+					(name "VDDIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -15.24 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 15.24 270)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -15.24 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "SDO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "SDI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "CSB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:IRLZ44N"
 			(pin_names
 				(hide yes)
@@ -2902,6 +3128,16 @@
 		)
 		(uuid "5eee0504-1c06-4db0-b03d-9cc1c38302e6")
 	)
+	(text "!!MANCA RADAR!!"
+		(exclude_from_sim no)
+		(at 133.604 150.368 0)
+		(effects
+			(font
+				(size 12.7 12.7)
+			)
+		)
+		(uuid "5f35ea0f-54c2-41f7-9b4e-d57999e3d0f4")
+	)
 	(text "Condensatore elettrolitico per\ncercare di rendere alimentazione stabile\n"
 		(exclude_from_sim no)
 		(at 236.982 70.358 0)
@@ -2931,6 +3167,16 @@
 			)
 		)
 		(uuid "8a7d1639-644f-4d4f-8bdf-0e70d1c9efa5")
+	)
+	(text "SCL\n"
+		(exclude_from_sim no)
+		(at 165.862 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8b8c4ce3-9278-4556-bc7b-d8202e1b2011")
 	)
 	(text "Protezione da picchi \ndi corrente"
 		(exclude_from_sim no)
@@ -2992,6 +3238,16 @@
 		)
 		(uuid "c170e1f8-f910-4442-a227-672f397951d7")
 	)
+	(text "SDA"
+		(exclude_from_sim no)
+		(at 165.862 106.934 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e81445e6-34da-4e9e-8f33-f890bde8726e")
+	)
 	(text "G = Gate\nD = Drain\nS = Source\nQuando il gate è attivo, \ndrain e source sono collegati,\nfacendo si che i led si accendano"
 		(exclude_from_sim no)
 		(at 32.004 19.05 0)
@@ -3001,6 +3257,12 @@
 			)
 		)
 		(uuid "fd855b6a-01c2-4ecd-83b1-9f9ae497009d")
+	)
+	(junction
+		(at 110.49 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "252cc505-d0f3-49e7-97f5-5c52e3bcfbd2")
 	)
 	(junction
 		(at 149.86 40.64)
@@ -3362,6 +3624,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 107.95) (xy 170.18 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a653987-b6d8-4cbf-b87b-78b790c2e790")
+	)
+	(wire
+		(pts
 			(xy 160.02 40.64) (xy 166.37 40.64)
 		)
 		(stroke
@@ -3422,6 +3694,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 72.39) (xy 157.48 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0a107a0-7f9f-4b83-91ff-5afcd1cd0caa")
+	)
+	(wire
+		(pts
 			(xy 175.26 71.12) (xy 166.37 71.12)
 		)
 		(stroke
@@ -3429,6 +3711,56 @@
 			(type default)
 		)
 		(uuid "a0c4130b-6119-4284-b126-7180824bdd78")
+	)
+	(wire
+		(pts
+			(xy 151.13 72.39) (xy 157.48 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a41d3a4e-b65e-48e8-b413-3b861cfaba53")
+	)
+	(wire
+		(pts
+			(xy 110.49 125.73) (xy 182.88 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4a5b260-3823-44a1-94b8-b6cd97789f1c")
+	)
+	(wire
+		(pts
+			(xy 163.83 67.31) (xy 151.13 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5f238df-d449-49a8-ba99-44d04661b638")
+	)
+	(wire
+		(pts
+			(xy 161.29 69.85) (xy 161.29 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a9a382-aa2d-4bd4-9103-08b37d1719b5")
+	)
+	(wire
+		(pts
+			(xy 163.83 95.25) (xy 163.83 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1076dd0-f03f-497c-b698-07a55917d498")
 	)
 	(wire
 		(pts
@@ -3552,6 +3884,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 113.03) (xy 110.49 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daec5b0a-d55d-434a-8e63-154adb05a1ae")
+	)
+	(wire
+		(pts
 			(xy 110.49 90.17) (xy 90.17 90.17)
 		)
 		(stroke
@@ -3582,6 +3924,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 95.25) (xy 163.83 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1942c08-0a5d-45d7-9232-a5ef0230085b")
+	)
+	(wire
+		(pts
 			(xy 195.58 62.23) (xy 205.74 62.23)
 		)
 		(stroke
@@ -3599,6 +3951,16 @@
 			(type default)
 		)
 		(uuid "ecfc58af-6168-4c33-bc9b-17eb05adb071")
+	)
+	(wire
+		(pts
+			(xy 151.13 69.85) (xy 161.29 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efaa7422-2bdf-45d6-8413-86949e1e04b3")
 	)
 	(wire
 		(pts
@@ -3639,6 +4001,16 @@
 			(type default)
 		)
 		(uuid "fe1a617f-3ae1-43d8-bdf6-2d311557f2c9")
+	)
+	(wire
+		(pts
+			(xy 170.18 113.03) (xy 161.29 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "feafd1ae-27ca-48dd-ab2f-b536842d7f36")
 	)
 	(symbol
 		(lib_id "encoder_rotativo:R_US")
@@ -4124,6 +4496,94 @@
 			(project ""
 				(path "/d5a61ab2-807f-4680-8873-8278cdf034f6"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Sensor:BME280")
+		(at 185.42 110.49 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1fd527e9-bdd5-4cb4-8975-e95fef322a00")
+		(property "Reference" "U2"
+			(at 196.85 111.7601 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BME280"
+			(at 196.85 109.2201 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering"
+			(at 147.32 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf"
+			(at 185.42 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "3-in-1 sensor, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8"
+			(at 185.42 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "8"
+			(uuid "66c10fe0-6c2f-4c87-bba2-d8fba341137c")
+		)
+		(pin "3"
+			(uuid "8a6267e8-bc49-4642-9c09-721c3bced2e2")
+		)
+		(pin "7"
+			(uuid "197832f8-bbf6-4a34-86bf-731278e17df0")
+		)
+		(pin "4"
+			(uuid "6f3d47a2-03d3-4ceb-a676-f263faff872a")
+		)
+		(pin "6"
+			(uuid "0c771fde-f689-4615-8743-7724b7c00dec")
+		)
+		(pin "1"
+			(uuid "43f8ab70-1029-4d15-954f-99d3c69510e6")
+		)
+		(pin "5"
+			(uuid "a95a99b4-714e-4359-b271-3d33a4567cbf")
+		)
+		(pin "2"
+			(uuid "d424d0f3-fb84-4f4f-b913-7114767913dd")
+		)
+		(instances
+			(project ""
+				(path "/d5a61ab2-807f-4680-8873-8278cdf034f6"
+					(reference "U2")
 					(unit 1)
 				)
 			)
